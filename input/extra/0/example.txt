@@ -1,0 +1,10 @@
+Cody	AMER - CBS - WEST - LAB - I
+Cody	AMER - CBS - WEST - LAB - II
+Cody	AMER - CBS - WEST - SMB
+Cody	AMER - CBS -  EAST - SMB
+Connor	AMER - TMT - WEST - I - REV - IV
+Connor	AMER - TMT - WEST - II - REV - IV
+Connor	AMER - TMT - WEST - SMB
+Parker	AMER - MAE - EAST - SMB
+Parker	AMER - MAE - AUT - E
+Parker	AMER - CBS - N
